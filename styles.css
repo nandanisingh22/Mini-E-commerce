@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+:root {
+  --primary--color: #1f2937;
+  --navy-pill-color: #374151;
+}
+.header {
+  background-color: var(--primary--color);
+  padding: 15px 2rem;
+}
+
+.logo {
+  color: white;
+}
+
+.nav {
+  display: flex;
+  justify-content: end;
+  gap: 15px;
+}
+
+.nav-pill {
+  text-decoration: none;
+  color: white;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background-color: var(--navy-pill-color);
+}
+
+.nav-pill:hover {
+  opacity: 0.5;
+}
+
+.nav-pill.active {
+  background-color: #3b82f6;
+}
+#productsDisplay {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.product-card {
+  width: 250px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-card-button-strip,
+.card-rating-discount-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.discount {
+  color: green;
+  font-weight: bold;
+}
+
+main {
+  margin: 3rem;
+}
+.cart-card-button-strip,
+.card-rating-discount-strip {
+  display: flex;
+  justify-content: space-between;
+}
+.product-button {
+  text-decoration: none;
+  color: #ffffff;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background-color: var(--navy-pill-color);
+}
+.product-button:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+#filters {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 2rem;
+  color: var(--navy-pill-color);
+}
+#gender-selection {
+  border: 1px solid var(--primary--color);
+  font-size: large;
+  padding: 4px;
+}
+.page-display {
+  display: flex;
+}
+#filters-section {
+  width: 20%;
+  color: var(--primary--color);
+}
+#productsDisplay {
+  width: 80%;
+}
+#rating-input {
+  width: 150px;
+}
+#clear-btn {
+  text-decoration: none;
+  color: #ffffff;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  background-color: var(--navy-pill-color);
+  cursor: pointer;
+}

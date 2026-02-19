@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="logo">E-Commerce</h1>
+      <nav class="nav">
+        <a href="#" class="nav-pill">Home</a>
+        <a href="#" class="nav-pill active">Products</a>
+        <a href="#" class="nav-pill">Cart</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="filters">
+        <h2>Our Range of Products</h2>
+        <div>
+          <select id="gender-selection">
+            <option value="">Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+      </section>
+      <section class="page-display">
+        <div id="filters-section">
+          <h2>Filters</h2>
+          <br />
+          <h3>Gender</h3>
+          <br />
+          <label><input type="radio" name="gender" value="male" /> Male</label>
+          <br /><br />
+          <label
+            ><input type="radio" name="gender" value="female" /> Female</label
+          >
+          <br /><br />
+          <h3>Rating: </h3>
+          <br />
+          <input id="rating-input" type="range" step="0.5" min="0" max="5" value="0"/>
+          <br /><br />
+          <p>Greater than: <span id="rating-value">0</span></p>
+          <br/>
+          <h3>Categories</h3>
+          <br/>
+          <label>
+            <input type="checkbox" class="category-checkbox" value="casual"> casual
+          </label>
+          <br/><br/>
+          <label>
+          <input type="checkbox" class="category-checkbox" value="semi-casual"> semi-casual
+        </label>
+        <br/><br/>
+        <label>
+        <input type="checkbox" class="category-checkbox" value="partywear"> partywear
+      </label>
+      <br/><br/>
+      <label>
+      <input type="checkbox" class="category-checkbox" value="sportswear"> sportwear
+    </label>
+    <br/><br/>
+    <button id="clear-btn"> Clear </button>
+        </div>
+        <div id="productsDisplay"></div>
+      </section>
+    </main>
+  </body>
+</html>
